@@ -1,10 +1,14 @@
 # Membangun APK TokoKita otomatis di GitHub (tanpa Android Studio).
-# Hasil: tab Actions -> run terbaru -> Artifacts -> "TokoKita-apk".
+# Hasil: halaman Releases repo (https://github.com/<user>/<repo>/releases/latest)
+# berisi TokoKita.apk yang bisa langsung diunduh dan dipasang di HP.
 name: Build APK
 
 on:
   push:
   workflow_dispatch:
+
+permissions:
+  contents: write   # dibutuhkan untuk membuat GitHub Release
 
 jobs:
   build:
@@ -29,8 +33,23 @@ jobs:
       - name: Build APK debug (siap install)
         run: ./gradlew assembleDebug --stacktrace
 
-      - name: Unggah APK
+      - name: Beri nama APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk TokoKita.apk
+
+      - name: Unggah APK (artifact Actions)
         uses: actions/upload-artifact@v4
         with:
           name: TokoKita-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: TokoKita.apk
+
+      - name: Terbitkan APK di GitHub Releases
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: TokoKita APK (build ${{ github.run_number }})
+          body: |
+            APK debug TokoKita, siap dipasang di Android 8.0 ke atas.
+            Unduh **TokoKita.apk**, buka di HP, lalu izinkan "Instal dari sumber tidak dikenal".
+          files: TokoKita.apk
+          make_latest: "true"
