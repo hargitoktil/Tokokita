@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Animasi centang sukses: lingkaran lalu tanda centang "tergambar" (trimPathEnd 0 -> 1) -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="120dp"
+            android:height="120dp"
+            android:viewportWidth="52"
+            android:viewportHeight="52">
+            <path
+                android:name="circle"
+                android:fillColor="#00000000"
+                android:pathData="M26,2 A24,24 0 1,1 25.99,2"
+                android:strokeWidth="3"
+                android:strokeColor="#2E7D32"
+                android:strokeLineCap="round"
+                android:trimPathEnd="0" />
+            <path
+                android:name="check"
+                android:fillColor="#00000000"
+                android:pathData="M14,27 L22,35 L38,18"
+                android:strokeWidth="4"
+                android:strokeColor="#2E7D32"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:trimPathEnd="0" />
+        </vector>
+    </aapt:attr>
+    <target android:name="circle">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="600"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="trimPathEnd"
+                android:valueFrom="0"
+                android:valueTo="1"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+    <target android:name="check">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="400"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="trimPathEnd"
+                android:startOffset="500"
+                android:valueFrom="0"
+                android:valueTo="1"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+</animated-vector>

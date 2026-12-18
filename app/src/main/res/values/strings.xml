@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TokoKita</string>
+    <string name="tagline">Belanja produk UMKM lokal</string>
+
+    <!-- Katalog -->
+    <string name="search_hint">Cari produk, toko, atau kota</string>
+    <string name="result_count">%1$d produk ditemukan</string>
+    <string name="cart">Keranjang</string>
+    <string name="cart_with_count">Keranjang (%1$d)</string>
+    <string name="empty_search_title">Produk tidak ditemukan</string>
+    <string name="empty_search_subtitle">Coba kata kunci lain atau pilih kategori Semua.</string>
+    <string name="reset_filter">Reset pencarian</string>
+    <string name="seller_city">%1$s • %2$s</string>
+    <string name="rating_format">★ %1$.1f</string>
+    <string name="action_theme">Ganti tema terang/gelap</string>
+    <string name="action_about">Tentang aplikasi</string>
+    <string name="about_title">Tentang TokoKita</string>
+    <string name="about_message">TokoKita adalah aplikasi e-business untuk membantu UMKM lokal menjual produknya secara online.\n\nDibuat oleh: Ninin Sapto Hargiyanto\nNIM: 260101020078\nPemrograman Berbasis Perangkat Bergerak\nUniversitas Siber Asia</string>
+
+    <!-- Detail -->
+    <string name="product_not_found">Produk tidak ditemukan</string>
+    <string name="stock_format">Stok %1$d</string>
+    <string name="city_format">Dikirim dari %1$s</string>
+    <string name="description">Deskripsi Produk</string>
+    <string name="quantity">Jumlah</string>
+    <string name="subtotal_format">Subtotal: %1$s</string>
+    <string name="add_to_cart">Tambah ke Keranjang</string>
+    <string name="added_to_cart_msg">%1$d × %2$s masuk keranjang</string>
+    <string name="view_cart">Lihat</string>
+    <string name="max_stock">Jumlah sudah mencapai stok maksimal</string>
+    <string name="share">Bagikan</string>
+    <string name="share_via">Bagikan lewat</string>
+    <string name="share_product_text">Lihat produk UMKM ini di TokoKita!\n%1$s – %2$s\nToko: %3$s (%4$s)</string>
+    <string name="chat_seller">Chat</string>
+    <string name="chat_template">Halo, saya tertarik dengan produk \"%1$s\" di TokoKita. Apakah masih tersedia?</string>
+    <string name="no_app_found">Tidak ada aplikasi yang dapat membuka tautan ini</string>
+    <string name="cd_increase">Tambah jumlah %1$s</string>
+    <string name="cd_decrease">Kurangi jumlah %1$s</string>
+    <string name="cd_increase_simple">Tambah jumlah</string>
+    <string name="cd_decrease_simple">Kurangi jumlah</string>
+
+    <!-- Keranjang -->
+    <string name="cart_title">Keranjang Belanja</string>
+    <string name="items_count">%1$d barang</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="shipping">Ongkos kirim</string>
+    <string name="total">Total</string>
+    <string name="free">Gratis</string>
+    <string name="checkout">Checkout</string>
+    <string name="item_removed">%1$s dihapus</string>
+    <string name="undo">Batal</string>
+    <string name="free_shipping_remaining">Belanja %1$s lagi untuk GRATIS ONGKIR 🚚</string>
+    <string name="free_shipping_unlocked">Yeay! Kamu dapat GRATIS ONGKIR 🎉</string>
+    <string name="empty_cart_title">Keranjangmu masih kosong</string>
+    <string name="empty_cart_subtitle">Yuk, dukung UMKM lokal dengan berbelanja produk favoritmu.</string>
+    <string name="shop_now">Mulai Belanja</string>
+    <string name="swipe_hint">Geser item ke kiri/kanan untuk menghapus</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">Checkout</string>
+    <string name="shipping_info">Data Pengiriman</string>
+    <string name="hint_name">Nama penerima</string>
+    <string name="hint_phone">Nomor HP</string>
+    <string name="hint_address">Alamat lengkap</string>
+    <string name="payment_method">Metode Pembayaran</string>
+    <string name="pay_transfer">Transfer Bank (Virtual Account)</string>
+    <string name="pay_ewallet">E-Wallet (QRIS)</string>
+    <string name="pay_cod">Bayar di Tempat (COD)</string>
+    <string name="order_summary">%1$d barang • Subtotal %2$s • Ongkir %3$s</string>
+    <string name="pay_now">Bayar Sekarang</string>
+
+    <!-- Sukses -->
+    <string name="success_title">Pesanan Berhasil!</string>
+    <string name="thanks_name">Terima kasih, %1$s. Pesananmu sedang diproses oleh penjual UMKM.</string>
+    <string name="order_id">No. Pesanan</string>
+    <string name="payment">Pembayaran</string>
+    <string name="share_receipt">Bagikan Bukti</string>
+    <string name="continue_shopping">Lanjut Belanja</string>
+    <string name="receipt_text">Bukti pesanan TokoKita\nNo: %1$s\nTotal: %2$s\nPembayaran: %3$s</string>
+</resources>

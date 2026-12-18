@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema utama: Material Components 3 (support library) dengan mode terang/gelap -->
+    <style name="Theme.TokoKita" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_700</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/green_100</item>
+        <item name="colorOnPrimaryContainer">@color/green_900</item>
+        <item name="colorSecondary">@color/amber_700</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">@color/amber_100</item>
+        <item name="colorOnSecondaryContainer">#3E2700</item>
+        <item name="android:colorBackground">@color/surface_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="android:statusBarColor">@color/green_700</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- Aktifkan transisi antar-activity (shared element) -->
+        <item name="android:windowActivityTransitions">true</item>
+    </style>
+
+    <!-- Tema splash screen (androidx.core:core-splashscreen) -->
+    <style name="Theme.TokoKita.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/green_700</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.TokoKita</item>
+    </style>
+
+    <style name="TextAppearance.TokoKita.Price" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

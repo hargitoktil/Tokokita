@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mode gelap: warna lebih lembut agar nyaman di mata -->
+    <style name="Theme.TokoKita" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#81C784</item>
+        <item name="colorOnPrimary">#003909</item>
+        <item name="colorPrimaryContainer">#1B5E20</item>
+        <item name="colorOnPrimaryContainer">#C8E6C9</item>
+        <item name="colorSecondary">#FFB74D</item>
+        <item name="colorOnSecondary">#3E2700</item>
+        <item name="colorSecondaryContainer">#5C3D00</item>
+        <item name="colorOnSecondaryContainer">#FFECB3</item>
+        <item name="android:colorBackground">#121410</item>
+        <item name="colorSurface">#121410</item>
+        <item name="android:statusBarColor">#121410</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActivityTransitions">true</item>
+    </style>
+</resources>
